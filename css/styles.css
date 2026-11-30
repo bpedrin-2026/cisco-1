@@ -1,3 +1,13 @@
+
+:root{
+  --sectionHead: midnightblue;
+  --h1Color: rgb(18, 99, 206);
+  --detailColor: rgb(29, 148, 132);
+  --pointsColor: rgb(50, 228, 169);
+  --alertColor: red;
+
+}
+
 body {
   background-color: rgb(20, 20, 20);
   color: rgb(181, 191, 245);
