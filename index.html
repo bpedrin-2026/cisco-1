@@ -649,8 +649,44 @@
 
         </details>
 
-
-
+        <h1>ICMP Messages</h1>
+        <details>
+            <summary>Destination or Service Unreachable</summary>
+            <ol>
+                <li>
+                    <span class="underline-points">Codes for ICMPv4</span>
+                    <ul class="normal">
+                        <li>0 - Net Unreachable</li>
+                        <li>1 - Host Unreachable</li>
+                        <li>2 - Protocol Unreachable</li>
+                        <li>3 - Port Unreachable</li>
+                    </ul>
+                </li>
+                <li>
+                    <span class="underline-points">Codes for ICMPv6</span>
+                    <ul class="normal">
+                        <li>0 - No route to destination</li>
+                        <li>1 - Communication with the destination is administratively prohibited</li>
+                        <li>2 - Beyond scope of the source address</li>
+                        <li>3 - Address Unreachable</li>
+                        <li>4 - Port Unreachable</li>
+                    </ul>
+                </li>
+            </ol>
+        </details>
+    
+        <details>
+            <summary>Time Exceeded</summary>
+            <ul>
+                <li><span class="underline-points"></span>ICMPv4
+                    <p class="normal">Uses TTL field</p>
+                </li>
+                <li><span class="underline-points">ICMPv6</span>
+                    <p class="normal">Uses IPv6 Hop Limit</p>
+                </li>
+            </ul>
+            <p class="normal">Time Exceeded messages are used by the <strong style="color: yellow;">traceroute</strong> tool.</p>
+        </details>
 
 
 
