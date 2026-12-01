@@ -1,18 +1,105 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=Vast+Shadow&display=swap');
+
+
 :root{
-    --backColor: lightgrey;
-    --shadow: 2px 2px 2px white, 3px 3px 20px blue;
+    --backColor: rgb(180, 177, 177);
+    --sectionshadow: 2px 2px 2px red,2px 2px 2px white, 3px 3px 20px blue;
+    --mainShadow: 2px 2px 2px white;
+    --detailShadow: 1px 1px 2px black, 2px 2px 5px white;
+    --layerShadow: 3px 3px 5px white, 4px 4px 10px black;
+}
+
+.center{
+    text-align: center;
 }
 
 body{
     background-color: var(--backColor);
+    font-family: 'Host Grotesk', sans-serif;
 }
 
 .section-header{
     color: midnightblue;
     font-size: 2.5em;
-    text-shadow: var(--shadow);
+    text-shadow: var(--sectionshadow);
 }
 
 h1{
-    
+    text-shadow: var(--mainShadow);
+}
+
+details{
+    font-size: 1.4em;
+    color:rgb(29, 164, 226);
+    text-shadow: var(--detailShadow);
+}
+
+details > summary{
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+details > *:not(summary){
+    color: rgb(13, 27, 90);
+    text-shadow: var(--layerShadow);
+}
+
+td:first-child{
+    text-align: left;
+    padding-left: 10px;
+    padding-right: 10px;
+    white-space: nowrap;
+}
+
+td{
+    text-align: left;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+/*  ------------------------
+        Site Header
+    ----------------------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+mark.search-hit {
+  background-color: yellow;
+  color: black;
+}
+
+#searchBox {
+  font-size: 1.3rem;
+  color: black;
+  background-color: aliceblue;
+  padding: 5px 10px;
+  width: 300px;
+}
+
+#matchCount {
+  font-size: 1.1rem;
+  margin-left: 10px;
+}
+
+#clearBtn {
+    font-size: 1.1rem;
+    padding: 5px 10px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+/* ------------------------- */
+
+
+@media print {
+  .site-header {
+    display: none;
+  }
 }
