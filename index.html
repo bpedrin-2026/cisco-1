@@ -202,11 +202,14 @@
                 <ul>
                     <li>show
                         <ul>
-                            <li>running-config (run)</li>
-                            <li>startup-config (start)</li>
-                            <li>ip interface brief</li>
                             <li>version</li>
-                            <li>interfaces</li> <!-- Used to view the status of interfaces on a device -->
+                            <li>interfaces</li>
+                            <li>ip interface brief</li>
+                            <li>clock</li>
+                            <li>users</li>
+                            <li>cdp neighbors</li>
+                            <li>running-status</li>
+                            <li>? (will display available commands)</li>
                         </ul>
                     </li>
                     <li>ping &lt;IP address&gt;</li>
@@ -240,7 +243,20 @@
                     <li>diff</li> <!-- Used to display differences between configurations -->
                     <li>format</li> <!-- Used to format a storage device -->
                     <li>factory-reset</li> <!-- Used to reset the device to its default configuration -->
-                    <li>show</li> <!-- Used to view information about the device -->
+                    <li>show
+                        <ul>
+                            <li>running-config (run)</li>
+                            <li>startup-config (start)</li>
+                            <li>ip interface brief</li>
+                            <li>arp (ip arp)
+                                <ul>
+                                    <li>pure layer 2 switches would not use this command</li>
+                                    <li>instead they would use: show mac-address-table</li>
+                                </ul>
+                            </li>
+                            <li>interfaces</li>
+                        </ul>
+                    </li> <!-- Used to view information about the device -->
                     <li>copy</li> <!-- Used to copy files on the device -->
                     <li>debug</li> <!-- Used to enable debugging on the device -->
                     <li>erase</li> <!-- Used to erase files on the device -->
@@ -293,7 +309,8 @@
                 <td>Move cursor to the end of the line</td>
             </tr>
             <tr>
-                <td>Ctrl + U or Ctrl + X</td>
+                <td>Ctrl + U<br>
+                    Ctrl + X</td>
                 <td>Delete from cursor to the beginning of the line</td>
             </tr>
             <tr>
@@ -326,11 +343,13 @@
                 <td>Auto-complete commands or arguments</td>
             </tr>
             <tr>
-                <td>Up Arrow or Ctrl + P</td>
+                <td>Up Arrow<br>
+                    Ctrl + P</td>
                 <td>Recall the previous command</td>
             </tr>
             <tr>
-                <td>Down Arrow or Ctrl + N</td>
+                <td>Down Arrow<br>
+                    Ctrl + N</td>
                 <td>Recall the next command</td>
             </tr>
             <tr>
@@ -358,7 +377,9 @@
                 <td>Moves the cursor forward one word</td>
             </tr>
             <tr>
-                <td>Ctrl + L or Ctrl + R or Ctrl + I</td>
+                <td>Ctrl + L<br>
+                    Ctrl + R<br>
+                    Ctrl + I</td>
                 <td>Clears the screen and redisplays the current command line</td>
             </tr>
         </table>
