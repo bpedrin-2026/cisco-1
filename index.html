@@ -820,7 +820,53 @@
             tool.</p>
     </details>
 
-
+    <h1>Addressing</h1>
+    <details>
+        <summary>Unicast, Broadcast, and Multicast</summary>
+        <ul class="normal">
+            <li><span class="underline-points">Unicast</span>
+                <ul>
+                    <li>One-to-One</li>
+                    <li>IPv4: 192.168.1.1</li>
+            <li><span class="underline-points">Broadcast</span>
+                <ul>
+                    <li>One-to-All</li>
+                    <li>IPv4: 255.255.255.255</li>
+                    <li>Directed broadcast: 192.168.1.255 - turned off by default with the command (no ip directed-broadcast)</li>
+                </ul>
+            </li>
+            <li><span class="underline-points">Multicast</span>
+                <ul>
+                    <li>One-to-Many</li>
+                    <li>IPv4: 224.0.0.0 - 239.255.255.255</li>
+                </ul>
+            </li>
+        </ul>
+    </details>
+    <details>
+        <summary>Public and Private Addresses</summary>
+        <ul class="normal">
+            <li><span class="underline-points">Public Addresses</span>
+                <ul>
+                    <li>Globally unique</li>
+                    <li>Routable on the Internet</li>
+                    <li>Assigned by IANA</li>
+                </ul>
+            </li>
+            <li><span class="underline-points">Private Addresses</span>
+                <ul>
+                    <li>Not routable on the Internet
+                        <ul>
+                            <li>First Range: 10.0.0.0 - 10.255.255.255</li>
+                            <li>Second Range: 172.16.0.0 - 172.31.255.255</li>
+                            <li>Third Range: 192.168.0.0 - 192.168.255.255</li>
+                        </ul>
+                    </li>
+                    <li>Can be used by anyone</li>
+                    <li>Must be translated to a public address to access the Internet</li>
+                </ul>
+            </li>
+    </details>
 
 
 
