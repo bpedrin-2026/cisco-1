@@ -867,7 +867,49 @@
                 </ul>
             </li>
     </details>
+    <br>
+    <hr><hr>
 
+    <div class="section-header">Section IV: IPv6 Addressing</div>
+    <br>
+    <details>
+        <summary>IPv6 Addressing</summary>
+        <p class="normal">
+            IPv6 addresses are 128 bits long and are represented in hexadecimal format.<br>
+            They are divided into eight groups of four hexadecimal digits, separated by colons.<br>
+            Leading zeros in each group can be omitted, and consecutive groups of zeros can be replaced with a double colon (::) once in an address.
+        </p>
+        <p class="normal">
+            Example: 2001:0db8:85a3:0000:0000:8a2e:0370:7334 can be shortened to 2001:db8:85a3::8a2e:370:7334<br>
+            Loopback Address: ::1
+        </p>
+        <p>Interface Configuration Commands</p>
+        <ul>
+            <li>interface &lt;type/number&gt;
+                <ul>
+                    <li>gigabitethernet 0/0/0
+                        <ul>
+                            <li>configure regular IPv6 address AND the link-local address</li>
+                        </ul>
+                    </li>
+                    <li>gigabitethernet 0/0/1
+                        <ul>
+                            <li>configure regular IPv6 address AND the link-local address</li>
+                        </ul>
+                    </li>
+                    <li>serial 0/0/0
+                        <ul>
+                            <li>configure regular IPv6 address AND the link-local address</li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+            <li>description &lt;description text&gt;</li>
+            <li>ipv6 address &lt;ipv6_address&gt;/&lt;prefix_length&gt; - (ex: R1(config)# ipv6 address 2001:db8:85a3::1/64)</li>
+            <li>no shutdown</li>
+            <li>exit</li>
+        </ul>
+    </details>
 
 
 
